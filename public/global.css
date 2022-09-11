@@ -1,4 +1,10 @@
+body {
+  font-family: 'Roboto Mono' !important;
+}
 
+li {
+  list-style: none;
+}
 
 #root {
   background: url(./img/background.png);
@@ -14,19 +20,50 @@
   justify-content: space-between;
 }
 
-.navbar ul li a {
-  font-size: 20px;
+.navbar ul > li > a,
+.footer > div > div > ul > li > a {
   font-weight: 400;
-  color: white;
+  color: #DEEBEC;
 }
 
-.navbar ul li a:hover {
+.navbar ul > li > a {
+  font-size: 20px;
+}
+
+.footer > div > div > ul > li > a {
+  font-size: 16px;
+}
+
+
+
+.navbar ul > li > a:hover,
+.footer div div ul li a:hover {
   color: aquamarine;
 }
 
 header {
   background-color: #1b1b1b;
 }
+
+.footer .copy-bg {
+  padding: 10px 15px 10px;
+  border-top: 1px solid rgb(23, 24, 73);
+  background: #333;
+  z-index: 2;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.copy-bg .container {
+  justify-content: center;
+  display: flex;
+}
+
+.footer div div ul {
+  display: flex;
+}
+
 
 #overlay {
   height: 100%;
@@ -40,11 +77,17 @@ header {
 /* Catalog */
 
 .title-container{ 
-  background-color: #333;
   position: relative;
+  background-color: #1b1b1b;
+  border-radius: 10px;
+  border: 1px solid #DEEBEC;
 }
 
 .title-container h3 { 
-  color: white !important;
+  color: #DEEBEC !important;
   z-index: 2;
+}
+
+#main_menu {
+  justify-content: flex-end;
 }

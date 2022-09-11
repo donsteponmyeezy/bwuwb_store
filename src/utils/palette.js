@@ -2,7 +2,7 @@ import theme from 'styled-theming';
 import { darken, lighten } from 'polished';
 
 export const colorBackground = theme('mode', {
-  light: 'white',
+  light: '#1b1b1b',
   dark: '#232329',
 });
 
@@ -27,7 +27,7 @@ export const colorHeaderDataPicker = theme('mode', {
 });
 
 export const colorText = theme('mode', {
-  light: '#646777',
+  light: '#DEEBEC',
   dark: '#dddddd',
 });
 

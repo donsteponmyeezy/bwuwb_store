@@ -75,6 +75,7 @@ const ProductItemsList = styled.div`
 const ProductCard = styled(Card)`
   padding: 0;
   width: 25%;
+  
 
   @media screen and (max-width: 1500px) {
     width: 33.3333%;
@@ -96,6 +97,7 @@ const ProductItem = styled(CardBody)`
   ${marginRight}: 30px;
   position: relative;
   background-color: ${colorBackground};
+  border-radius: 28px;
 `;
 
 const ProductItemImageWrap = styled.div`
