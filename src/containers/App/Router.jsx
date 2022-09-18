@@ -5,14 +5,14 @@ import { colorBackgroundBody } from '@/utils/palette';
 import { paddingLeft } from '@/utils/directions';
 import Layout from '../Layout/index';
 import MainWrapper from './MainWrapper';
-import ExamplePageOne from '../Example/index';
+import Home from '../Example/index';
 import ExamplePageTwo from '../ExampleTwo/index';
 import Catalog from '../Catalog/index';
-import MaterialForm from '../MaterialForm';
+import MaterialForm from '../MaterialForm/index';
 
 const Pages = () => (
   <Switch>
-    <Route path="/pages/one" component={ExamplePageOne} />
+    <Route path="/pages/one" component={Home} />
     <Route path="/pages/two" component={ExamplePageTwo} />
   </Switch>
 );
@@ -33,7 +33,7 @@ const Router = () => (
         <Route exact path="/shop" component={Catalog} />
         <Route exact path="/log_in" component={Catalog} />
         <Route exact path="/application" component={MaterialForm} />
-        <Route path="/" component={wrappedRoutes} />
+        <Route path="/" component={Home} />
       </Switch>
     </main>
   </MainWrapper>
