@@ -8,6 +8,7 @@ li {
 
 #root {
   background: url(./img/background.png);
+  min-height: 84.1vh;
 }
 
 .navbar-brand {
@@ -72,15 +73,36 @@ header {
   position: fixed;
   opacity: 0.5;
 }
-
-
 /* Catalog */
+.top-container {
+display: flex;
+justify-content: center;
+}
 
 .title-container{ 
   position: relative;
-  background-color: #1b1b1b;
-  border-radius: 10px;
-  border: 1px solid #DEEBEC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+}
+
+.title-container button {
+  padding: 0.7em;
+  color: #1b1b1b;
+  font-family:'roboto mono';
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  margin: 2px 1px 0;
+  border-radius: 8px;
+  border: #1b1b1b 1px solid;
+  transition: background-color 0.4s;
+}
+
+.title-container button:hover {
+  background-color: aquamarine;
+  color: #1b1b1b;
 }
 
 .title-container h3 { 
@@ -90,4 +112,17 @@ header {
 
 #main_menu {
   justify-content: flex-end;
+}
+
+.application-title {
+  visibility: hidden;
+}
+
+@media (max-width: 605px) {
+  .title-container button {
+    padding: 6px;
+  }
+  .title-container {
+    flex-wrap: wrap;
+  }
 }

@@ -3,10 +3,16 @@ import { Col } from 'react-bootstrap';
 import ProductItems from '@/shared/components/catalog/ProductItems';
 import catalogLists from './catalog_lists';
 
-function CatalogItems(props) {
-  const holder = props.page;
-  switch (props.page) {
+
+export default function CatalogItems(props) {
+  const page = props.page;
+  let holder;
+  switch (page) {
     case 'pants': holder = catalogLists.pants;
+    break;
+    case 'shirts': holder = catalogLists.shirts;
+    break;
+    case 'flannels': holder = catalogLists.flannels;
     break;
     default: holder = catalogLists.featured;
   }
@@ -17,4 +23,4 @@ function CatalogItems(props) {
   );
 }
 
-export default CatalogItems;
+

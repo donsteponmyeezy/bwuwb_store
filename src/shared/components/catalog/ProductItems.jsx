@@ -6,8 +6,8 @@ import { Card, CardBody } from '@/shared/components/Card';
 import { colorAccent, colorAdditional, colorBackground } from '@/utils/palette';
 import { right, left, marginRight } from '@/utils/directions';
 
-const Sale = `${process.env.PUBLIC_URL}/img/for_store/catalog/sale_lable.png`;
-const New = `${process.env.PUBLIC_URL}/img/for_store/catalog/new_lable.png`;
+// const Sale = `${process.env.PUBLIC_URL}/img/for_store/catalog/sale_lable.png`;
+// const New = `${process.env.PUBLIC_URL}/img/for_store/catalog/new_lable.png`;
 
 const ProductItems = ({ items }) => (
   <ProductItemsWrap>
@@ -16,8 +16,8 @@ const ProductItems = ({ items }) => (
         <ProductCard key={item.id}>
           <ProductItem>
             <ProductItemLink to="/e-commerce/product_page">
-              {item.new ? <ProductItemLabel src={New} alt="new" /> : ''}
-              {item.sale ? <ProductItemLabel src={Sale} alt="sale" /> : ''}
+              {/* {item.new ? <ProductItemLabel src={New} alt="new" /> : ''}
+              {item.sale ? <ProductItemLabel src={Sale} alt="sale" /> : ''} */}
               <ProductItemImageWrap>
                 <ProductItemImage src={item.src} alt="catalog-item-img" />
               </ProductItemImageWrap>
@@ -26,12 +26,12 @@ const ProductItems = ({ items }) => (
                 <ProductItemDescription>{item.description}</ProductItemDescription>
                 <ProductItemPrice>${item.price}</ProductItemPrice>
                 {item.sale ? <ProductItemOldPrice>${item.oldPrice}</ProductItemOldPrice> : ''}
-                {item.colors.map(color => (
+                {/* {item.colors.map(color => (
                   <ProductItemColor
                     key={color}
                     style={{ background: color }}
                   />
-                ))}
+                ))} */}
               </ProductItemInfo>
             </ProductItemLink>
           </ProductItem>
