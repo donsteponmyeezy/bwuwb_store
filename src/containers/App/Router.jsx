@@ -30,7 +30,7 @@ const Router = () => (
   <MainWrapper>
     <main>
       <Switch>
-        <Route exact path="/catalog" component={Catalog} />
+        <Route exact path="/shop" component={Catalog} />
         <Route exact path="/log_in" component={Catalog} />
         <Route exact path="/application" component={MaterialForm} />
         <Route path="/" component={wrappedRoutes} />

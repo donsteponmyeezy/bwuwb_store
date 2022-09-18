@@ -12,11 +12,14 @@ function Catalog() {
           <button type="button" onClick={() => setPage('featured')}>Featured</button>
           <button type="button" onClick={() => setPage('pants')}>Pants</button>
           <button type="button" onClick={() => setPage('shirts')}>Shirts</button>
+          <button type="button" onClick={() => setPage('sunhats')}>Sun Hats</button>
           <button type="button" onClick={() => setPage('flannels')}>Flannels</button>
-          <button type="button" onClick={() => setPage('flannels')}>Bandanas</button>
-          <button type="button" onClick={() => setPage('flannels')}>Hats</button>
-          <button type="button" onClick={() => setPage('flannels')}>Shorts</button>
-          <button type="button" onClick={() => setPage('flannels')}>Hoodies</button>
+          <button type="button" onClick={() => setPage('jackets')}>Jackets</button>
+          <button type="button" onClick={() => setPage('buckets')}>Buckets</button>
+          <button type="button" onClick={() => setPage('shorts')}>Shorts</button>
+          <button type="button" onClick={() => setPage('accessories')}>Accessories</button>   
+          
+          
         </Col>
       </Row>
       <Row>

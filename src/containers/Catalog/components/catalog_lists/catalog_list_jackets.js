@@ -1,0 +1,30 @@
+export default [
+  {
+    id: 1,
+    src: `${process.env.PUBLIC_URL}/img/for_store/catalog/jackets/l_branded_jean_jacket_front.png`,
+    title: 'L Branded Jean Jacket',
+    price: '12',
+    description: 'Awesome item from Glassy brand',
+    colors: ['#00b3c6', '#50e3c2', '#fa4a86'],
+    new: true,
+  },
+  {
+    id: 2,
+    src: `${process.env.PUBLIC_URL}/img/for_store/catalog/jackets/l_branded_jean_jacket_two_front.png`,
+    title: 'L Branded Jean Jacket',
+    price: '17',
+    description: 'Awesome item from Glassy brand',
+    colors: ['#d4d4d4', '#5ff4d3', '#f7a9c4'],
+    new: true,
+  },
+  {
+    id: 3,
+    src: `${process.env.PUBLIC_URL}/img/for_store/catalog/jackets/l_distressed_combat_jacket_front.png`,
+    title: 'L Distressed Combat Jacket',
+    price: '17',
+    description: 'Awesome item from Glassy brand',
+    colors: ['#fa93bd'],
+    sale: true,
+    oldPrice: '23',
+  },
+];
