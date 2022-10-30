@@ -5,7 +5,9 @@ import { borderRadius, shadow } from '@/utils/styles';
 import { left } from '@/utils/directions';
 
 export const Card = styled(BootstrapCard)`
-  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  width: 60%;
   padding-bottom: 30px;
   height: ${props => (props.height || '100%')};
   border: none;
@@ -14,8 +16,8 @@ export const Card = styled(BootstrapCard)`
 
 export const CardBody = styled(Card.Body)`
   height: 100%;
-  background-color: ${colorBackground};
-  border-radius: ${borderRadius};
+  background-color: #272727;
+  border-radius: 1.5rem;
   box-shadow: ${shadow};
   padding: 20px;
 `;
@@ -25,6 +27,8 @@ export const CardTitleWrap = styled.div`
   text-transform: uppercase;
   position: relative;
   text-align: ${left};
+  display: flex;
+  justify-content: center;
 
   &:not(:first-child) {
     margin-top: 40px;
@@ -39,6 +43,7 @@ export const CardTitle = styled.h5`
   font-size: 13px;
   text-align: ${left};
   font-weight: 700;
+  color: #C9D2E9;
   ${props => props.centered && `
     text-align: center;
   `}

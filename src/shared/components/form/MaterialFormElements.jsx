@@ -7,6 +7,8 @@ import { left, right } from '@/utils/directions';
 export const MaterialFormContainer = styled.form`
   text-align: ${left};
   
+  
+  
   label {
     font-size: 12px;
     color: ${colorText};
@@ -19,8 +21,9 @@ export const MaterialFormContainer = styled.form`
 
 export const MaterialFormLabel = styled.span`
   margin: 0;
-  font-size: 12px;
-  color: ${colorText};
+  
+  font-size: 1rem;
+  color: #C89DCD;
 `;
 
 export const MaterialTextField = styled(TextField)`
@@ -32,20 +35,20 @@ export const MaterialTextField = styled(TextField)`
   }
 
   & > div:before {
-    border-bottom-color: ${colorFieldsBorder};
+    border-bottom-color: #927196;
   }
 
   & > div:hover:before {
-    border-bottom: 1px solid ${colorAccent} !important;
+    border-bottom: 1px solid #EA3324 !important;
   }
 
   & > div:after {
-    border-color: ${colorAccent};
+    border-color: #EA3324;
   }
 
   input, textarea {
-    font-size: 12px;
-    color: ${colorText};
+    font-size: 1rem;
+    color: #C9D2E9;
   }
 
   label {

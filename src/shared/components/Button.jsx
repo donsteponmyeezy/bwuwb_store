@@ -4,7 +4,6 @@ import {
   ButtonGroup as BootstrapButtonGroup,
 } from 'react-bootstrap';
 import styled from 'styled-components';
-import { darken } from 'polished';
 import {
   colorLightGray,
   colorBlue,
@@ -113,19 +112,16 @@ const getBorderRadius = (rounded, squared) => {
 };
 
 export const Button = styled(BootstrapButton)`
-  border-radius: ${props => getBorderRadius(props.rounded, props.squared)};
   padding: ${props => getPaddings(props.size)};
   margin-bottom: 20px;
   transition: all 0.4s;
-  font-size: 14px;
+  font-size: 1rem;
   position: relative;
   overflow: hidden;
   z-index: 0;
   ${marginRight}: 15px;
-  background-color: ${props => getBackgroundColor(props.variant) || 'transparent'};
-  border: 1px solid;
-  border-color: ${props => getColor(props.variant)};
-  color: ${props => getTextColor(props.variant)};
+  background-color: #927196;
+  color: #272727;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -141,15 +137,13 @@ export const Button = styled(BootstrapButton)`
     height: 0;
     width: 0;
     border-radius: 50%;
-    background-color: ${colorAccent};
     transition: width 0.3s ease-in-out, height 0.3s ease-in-out;
     z-index: -1;
     content: "";
     top: 0;
     transform: ${translate};
     ${left}: 0;
-    background-color: ${props => (getHoverColor(props.variant) || darken(0.1, colorLightGray))
-    };
+    background-color: #C9D2E9;
   }
 
   span{
@@ -177,8 +171,7 @@ export const Button = styled(BootstrapButton)`
     outline: none;
     box-shadow: none !important;
     color: ${props => getHoverTextColor(props.variant)};
-    border-color: ${props => (getHoverColor(props.variant) || darken(0.1, colorLightGray))
-    };
+    
     background-color: ${props => getBackgroundColor(props.variant) || 'transparent'};
 
     &:before {
@@ -204,7 +197,7 @@ export const Button = styled(BootstrapButton)`
 
   &:disabled {
     background-color: ${colorBackgroundBody};
-    border-color: ${colorBackgroundBody};
+   
     color: ${colorDustyWhite};
     pointer-events: none;
 

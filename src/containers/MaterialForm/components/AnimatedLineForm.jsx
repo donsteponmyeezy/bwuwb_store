@@ -59,8 +59,7 @@ const AnimatedLine = ({ onSubmit }) => {
       <Card>
         <CardBody>
           <CardTitleWrap>
-            <CardTitle>{t('forms.material_from.animated_line')}</CardTitle>
-            <CardSubhead>Material design fields</CardSubhead>
+            <CardTitle>{t('Member Applaction')}</CardTitle>
           </CardTitleWrap>
           <Form onSubmit={onSubmit}>
             {({ handleSubmit, form }) => (

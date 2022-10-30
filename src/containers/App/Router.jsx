@@ -9,6 +9,7 @@ import Home from '../Example/index';
 import ExamplePageTwo from '../ExampleTwo/index';
 import Catalog from '../Catalog/index';
 import MaterialForm from '../MaterialForm/index';
+import Cart from '../Cart/index';
 
 const Pages = () => (
   <Switch>
@@ -33,7 +34,10 @@ const Router = () => (
         <Route exact path="/shop" component={Catalog} />
         <Route exact path="/log_in" component={Catalog} />
         <Route exact path="/application" component={MaterialForm} />
+        <Route exact path="/cart" component={Cart} />
         <Route path="/" component={Home} />
+
+
       </Switch>
     </main>
   </MainWrapper>

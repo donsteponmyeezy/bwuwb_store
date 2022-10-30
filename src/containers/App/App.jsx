@@ -11,6 +11,7 @@ import ScrollToTop from './ScrollToTop';
 import GlobalStyles from './globalStyles';
 
 
+
 const ThemeComponent = ({ children }) => {
   const {
     mode, direction,

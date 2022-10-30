@@ -41,8 +41,11 @@ export const FormGroupLabel = styled.span`
 `;
 
 export const FormButtonToolbar = styled(ButtonToolbar)`
-  margin-top: 10px;
-  direction: ${direction};
+  padding-top: 1rem;
+  
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
 `;
 
 export const FormGroupDescription = styled.span`
@@ -223,8 +226,6 @@ export const FormFieldButton = styled.button`
   height: 32px;
   cursor: pointer;
   transition: all 0.3s;
-  background: ${props => (props.active ? colorAccent : colorFieldsBorder)};
-  border: 1px solid ${props => (props.active ? colorAccent : colorFieldsBorder)};
   display: flex;
   align-items: center;
   justify-content: center;
