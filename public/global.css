@@ -28,7 +28,12 @@ li {
 }
 
 .navbar ul > li > a {
-  font-size: 20px;
+  display: flex;
+  width: 12rem;
+  font-size: 1.42rem;
+  justify-content: center;
+  align-items: center;
+  
 }
 
 .footer > div > div > ul > li > a {
@@ -98,11 +103,12 @@ justify-content: center;
   border-radius: 8px;
   border: #1b1b1b 1px solid;
   transition: background-color 0.4s;
+  margin: 1.5rem;
 }
 
 .title-container button:hover {
-  background-color: aquamarine;
-  color: #1b1b1b;
+  background-color: #927196;
+  color: #C9D2E9;
 }
 
 .title-container h3 { 
