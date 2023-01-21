@@ -35,7 +35,8 @@
     "smooth-scrollbar": "^8.5.3",
     "split-type": "^0.3.2",
     "styled-components": "^5.3.5",
-    "styled-theming": "^2.2.0"
+    "styled-theming": "^2.2.0",
+    "yarn": "^1.22.19"
   },
   "resolutions": {
     "styled-components": "^5",
